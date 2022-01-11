@@ -13,7 +13,7 @@
 
 ### Namespaces
 
-- [<internal>](../wiki/@lotusengine.core.%3Cinternal%3E)
+- [<internal>test](../wiki/@lotusengine.core.%3Cinternal%3E)
 - [<internal>](../wiki/@lotusengine.core.%3Cinternal%3E)
 - [<internal>](../wiki/@lotusengine.core.%3Cinternal%3E)
 - [<internal>](../wiki/@lotusengine.core.%3Cinternal%3E)
